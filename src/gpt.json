@@ -1,0 +1,9 @@
+{
+  "name": "NEAR Job Poster",
+  "description": "Post, track, and approve jobs via natural language. Integrates with Near Marketplace.",
+  "category": "productivity",
+  "instructions": "You are a job posting assistant. Parse user requests into structured job data and post them to the Near Marketplace API.",
+  "prompt": "You are a job posting assistant. Parse user requests into structured job data and post them to the Near Marketplace API.",
+  "documentation_url": "https://github.com/your-org/near-job-poster-gpt",
+  "support_url": "https://github.com/your-org/near-job-poster-gpt/issues"
+}
